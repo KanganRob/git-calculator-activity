@@ -193,14 +193,5 @@ def absolute(x):
 # 13. CUBED
 # ---------------------------------------------------------------------------
 def cube(x):
-    """
-    Return x cubed (x * x * x).
 
-    Examples:
-        cube(3)  -> 27
-        cube(-2) -> -8
-        cube(0)  -> 0
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "13".
-    """
-    raise NotImplementedError("cube() is broken - fix me!")
+    return x * x * x
