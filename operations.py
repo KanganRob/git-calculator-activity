@@ -186,7 +186,7 @@ def absolute(x):
 
     ⚠ MENU: you must also add this to the menu in calculator.py as option "12".
     """
-    raise NotImplementedError("absolute() is broken - fix me!")
+    return abs(x)
 
 
 # ---------------------------------------------------------------------------
