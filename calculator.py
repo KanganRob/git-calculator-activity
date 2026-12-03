@@ -32,11 +32,12 @@ MENU = [
     ("3", " Multiply          a x b", operations.multiply, 2, float),
     ("4", " Divide            a / b", operations.divide, 2, float),
     ("5", " Squared           x^2", operations.square, 1, float),
-    ("6", " Power of          a^b", operations.power, 2, float),
+    ("6", " Power Of          a^b", operations.power, 2, float),
     ("7", " Factorial         n!", operations.factorial, 1, int),
-    ("8", " Random number     between a and b", operations.random_number, 2, int),
+    ("8", " Random Number     between a and b", operations.random_number, 2, int),
     ("9", " Modulo            a % b", operations.modulo, 2, int),
     ("10", "Negate            -x", operations.negate, 1, float),
+    ("13", "Cube              x^3", operations.cube, 1, float),
 ]
 
 def ask_number(prompt, kind):

@@ -57,18 +57,11 @@ def multiply(a, b):
 # 4. DIVISION
 # ---------------------------------------------------------------------------
 def divide(a, b):
-    """
-    Return a divided by b.
-
-    If b is 0, do NOT crash with Python's ZeroDivisionError.
-    Instead:  raise ValueError("Cannot divide by zero")
-
-    Examples:
-        divide(10, 2) -> 5.0
-        divide(7, 2)  -> 3.5
-        divide(5, 0)  -> raises ValueError
-    """
-    raise NotImplementedError("divide() is broken - fix me!")
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    else:
+        result = a / b
+        return result
 
 
 # ---------------------------------------------------------------------------
@@ -186,14 +179,5 @@ def absolute(x):
 # 13. CUBED
 # ---------------------------------------------------------------------------
 def cube(x):
-    """
-    Return x cubed (x * x * x).
 
-    Examples:
-        cube(3)  -> 27
-        cube(-2) -> -8
-        cube(0)  -> 0
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "13".
-    """
-    raise NotImplementedError("cube() is broken - fix me!")
+    return x * x * x
