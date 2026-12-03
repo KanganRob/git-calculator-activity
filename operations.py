@@ -174,7 +174,11 @@ def absolute(x):
 
     ⚠ MENU: you must also add this to the menu in calculator.py as option "12".
     """
-    return abs(x)
+  if x < 0:
+    return -x
+  else:
+    return x
+
 
 
 # ---------------------------------------------------------------------------
