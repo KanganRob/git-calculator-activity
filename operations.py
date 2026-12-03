@@ -118,36 +118,22 @@ def random_number(low, high):
 # 9. MODULO
 # ---------------------------------------------------------------------------
 def modulo(a, b):
-    """
-    Return the remainder when a is divided by b.
-
-    If b is 0:  raise ValueError("Cannot divide by zero")
-
-    Examples:
-        modulo(10, 3) -> 1
-        modulo(9, 3)  -> 0
-        modulo(5, 0)  -> raises ValueError
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "9".
-    """
-    raise NotImplementedError("modulo() is broken - fix me!")
+    if b == 0:
+        raise ValueError("Cannot perform modulo with divisor zero")
+    else:
+        result = a % b
+        return result
 
 
 # ---------------------------------------------------------------------------
 # 10. NEGATE  (the +/- button)
 # ---------------------------------------------------------------------------
 def negate(x):
-    """
-    Return x with its sign flipped.
-
-    Examples:
-        negate(5)  -> -5
-        negate(-3) -> 3
-        negate(0)  -> 0
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "10".
-    """
-    raise NotImplementedError("negate() is broken - fix me!")
+    if x == 0:
+        return 0
+    else:
+        result = -x
+        return result
 
 
 # ---------------------------------------------------------------------------
@@ -166,7 +152,9 @@ def percentage(part, whole):
 
     ⚠ MENU: you must also add this to the menu in calculator.py as option "11".
     """
-    raise NotImplementedError("percentage() is broken - fix me!")
+    if whole == 0:
+        raise ValueError("Whole number cannot be zero")
+    return (part / whole) * 100
 
 
 # ---------------------------------------------------------------------------
