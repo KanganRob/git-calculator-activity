@@ -161,24 +161,10 @@ def percentage(part, whole):
 # 12. ABSOLUTE VALUE
 # ---------------------------------------------------------------------------
 def absolute(x):
-    """
-    Return the distance of x from zero (always positive or zero).
-
-    Challenge: use an if statement - don't use Python's abs() function!
-    (Your reviewer will check.)
-
-    Examples:
-        absolute(-7)   -> 7
-        absolute(7)    -> 7
-        absolute(-2.5) -> 2.5
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "12".
-    """
-  if x < 0:
-    return -x
-  else:
-    return x
-
+    if x < 0:
+        return -x
+    else:
+        return x
 
 
 # ---------------------------------------------------------------------------
