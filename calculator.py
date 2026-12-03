@@ -35,6 +35,7 @@ MENU = [
     ("6", "Power of        a^b", operations.power, 2, float),
     ("7", "Factorial       n!", operations.factorial, 1, int),
     ("8", "Random number   between a and b", operations.random_number, 2, int),
+    ("11", "Percentage      (part / whole * 100)", operations.percentage, 2, int),
     ("13", "cube            x^3", operations.cube, 1, float),
 ]
 
