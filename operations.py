@@ -28,7 +28,7 @@ def add(a, b):
         add(-1, 1)   -> 0
         add(2.5, 0.5) -> 3.0
     """
-    raise NotImplementedError("add() is broken - fix me!")
+    return a + b
 
 
 # ---------------------------------------------------------------------------
@@ -43,109 +43,65 @@ def subtract(a, b):
         subtract(4, 10) -> -6
         subtract(5.5, 0.5) -> 5.0
     """
-    raise NotImplementedError("subtract() is broken - fix me!")
+    return a - b
 
 
 # ---------------------------------------------------------------------------
 # 3. MULTIPLICATION
 # ---------------------------------------------------------------------------
 def multiply(a, b):
-    """
-    Return a multiplied by b.
-
-    Examples:
-        multiply(3, 4)   -> 12
-        multiply(-2, 5)  -> -10
-        multiply(7, 0)   -> 0
-    """
-    raise NotImplementedError("multiply() is broken - fix me!")
-
+    result = a * b
+    return result
 
 # ---------------------------------------------------------------------------
 # 4. DIVISION
 # ---------------------------------------------------------------------------
 def divide(a, b):
-    """
-    Return a divided by b.
-
-    If b is 0, do NOT crash with Python's ZeroDivisionError.
-    Instead:  raise ValueError("Cannot divide by zero")
-
-    Examples:
-        divide(10, 2) -> 5.0
-        divide(7, 2)  -> 3.5
-        divide(5, 0)  -> raises ValueError
-    """
-    raise NotImplementedError("divide() is broken - fix me!")
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    else:
+        result = a / b
+        return result
 
 
 # ---------------------------------------------------------------------------
 # 5. SQUARED
 # ---------------------------------------------------------------------------
 def square(x):
-    """
-    Return x squared (x multiplied by itself).
+    return x * x
 
-    Examples:
-        square(4)  -> 16
-        square(-3) -> 9
-        square(0)  -> 0
-    """
-    raise NotImplementedError("square() is broken - fix me!")
 
 
 # ---------------------------------------------------------------------------
 # 6. POWER OF
 # ---------------------------------------------------------------------------
 def power(base, exponent):
-    """
-    Return base raised to the power of exponent.
 
-    Hint: you can use the ** operator, or try writing it with a loop!
-
-    Examples:
-        power(2, 3)  -> 8
-        power(5, 0)  -> 1
-        power(10, 2) -> 100
-    """
-    raise NotImplementedError("power() is broken - fix me!")
+    return base ** exponent
 
 
 # ---------------------------------------------------------------------------
 # 7. FACTORIAL
 # ---------------------------------------------------------------------------
 def factorial(n):
-    """
-    Return n! (n factorial) = n * (n-1) * (n-2) * ... * 1
 
-    Rules:
-        factorial(0) is 1
-        If n is negative:  raise ValueError("Factorial of a negative number is undefined")
+    if n < 0:
+        raise ValueError("Cannot calculate factorial of negative numbers")
 
-    Challenge: write it with a loop - don't use math.factorial()!
+    result = 1
+    for number in range(1, n + 1):
+        result *= number
 
-    Examples:
-        factorial(5) -> 120   (5 * 4 * 3 * 2 * 1)
-        factorial(0) -> 1
-        factorial(-2) -> raises ValueError
-    """
-    raise NotImplementedError("factorial() is broken - fix me!")
+    return result
 
 
 # ---------------------------------------------------------------------------
 # 8. RANDOM
 # ---------------------------------------------------------------------------
 def random_number(low, high):
-    """
-    Return a random WHOLE number between low and high (both included).
 
-    Hint: the random module is already imported at the top of this file.
-
-    Examples:
-        random_number(1, 6)   -> any of 1, 2, 3, 4, 5, 6  (like a dice roll)
-        random_number(5, 5)   -> 5
-    """
-    raise NotImplementedError("random_number() is broken - fix me!")
+    n = random.randint(low, high)
+    return n
 
 
 # ===========================================================================
@@ -162,36 +118,22 @@ def random_number(low, high):
 # 9. MODULO
 # ---------------------------------------------------------------------------
 def modulo(a, b):
-    """
-    Return the remainder when a is divided by b.
-
-    If b is 0:  raise ValueError("Cannot divide by zero")
-
-    Examples:
-        modulo(10, 3) -> 1
-        modulo(9, 3)  -> 0
-        modulo(5, 0)  -> raises ValueError
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "9".
-    """
-    raise NotImplementedError("modulo() is broken - fix me!")
+    if b == 0:
+        raise ValueError("Cannot perform modulo with divisor zero")
+    else:
+        result = a % b
+        return result
 
 
 # ---------------------------------------------------------------------------
 # 10. NEGATE  (the +/- button)
 # ---------------------------------------------------------------------------
 def negate(x):
-    """
-    Return x with its sign flipped.
-
-    Examples:
-        negate(5)  -> -5
-        negate(-3) -> 3
-        negate(0)  -> 0
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "10".
-    """
-    raise NotImplementedError("negate() is broken - fix me!")
+    if x == 0:
+        return 0
+    else:
+        result = -x
+        return result
 
 
 # ---------------------------------------------------------------------------
@@ -210,41 +152,24 @@ def percentage(part, whole):
 
     ⚠ MENU: you must also add this to the menu in calculator.py as option "11".
     """
-    raise NotImplementedError("percentage() is broken - fix me!")
+    if whole == 0:
+        raise ValueError("Whole number cannot be zero")
+    return (part / whole) * 100
 
 
 # ---------------------------------------------------------------------------
 # 12. ABSOLUTE VALUE
 # ---------------------------------------------------------------------------
 def absolute(x):
-    """
-    Return the distance of x from zero (always positive or zero).
-
-    Challenge: use an if statement - don't use Python's abs() function!
-    (Your reviewer will check.)
-
-    Examples:
-        absolute(-7)   -> 7
-        absolute(7)    -> 7
-        absolute(-2.5) -> 2.5
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "12".
-    """
-    raise NotImplementedError("absolute() is broken - fix me!")
+    if x < 0:
+        return -x
+    else:
+        return x
 
 
 # ---------------------------------------------------------------------------
 # 13. CUBED
 # ---------------------------------------------------------------------------
 def cube(x):
-    """
-    Return x cubed (x * x * x).
 
-    Examples:
-        cube(3)  -> 27
-        cube(-2) -> -8
-        cube(0)  -> 0
-
-    ⚠ MENU: you must also add this to the menu in calculator.py as option "13".
-    """
-    raise NotImplementedError("cube() is broken - fix me!")
+    return x * x * x

@@ -1,15 +1,12 @@
 # Our Team
 
-Team name:
-
-<!--
-FINAL CHALLENGE: once your calculator works, EVERY team member must add
-their own line to the table below - each on their own branch, each with
-their own pull request into dev.
-
-Everyone will be editing the SAME spot in this file, so expect a
-MERGE CONFLICT. That's the point! See README.md, Part 5.
--->
+Team name: TBD
 
 | Name | GitHub username | Functions I fixed |
 |------|-----------------|-------------------|
+
+| Robert | KanganRob | multiplication, division, modulo & negate |
+| bb-bki | bb-bki | add, subtract, percentage & absolute |
+| Matias | Matias543234  | square, power, factorial, random_number & cubed |
+
+
