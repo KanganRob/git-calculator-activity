@@ -27,6 +27,7 @@ import operations
 # ---------------------------------------------------------------------------
 MENU = [
     # key, label, function, number of inputs, input type
+
     ("1", " Add               a + b", operations.add, 2, float),
     ("2", " Subtract          a - b", operations.subtract, 2, float),
     ("3", " Multiply          a x b", operations.multiply, 2, float),
@@ -37,7 +38,9 @@ MENU = [
     ("8", " Random Number     between a and b", operations.random_number, 2, int),
     ("9", " Modulo            a % b", operations.modulo, 2, int),
     ("10", "Negate            -x", operations.negate, 1, float),
-    ("13", "Cube              x^3", operations.cube, 1, float),
+    ("11", "Percentage      (part / whole * 100)", operations.percentage, 2, int),
+    ("13", "cube            x^3", operations.cube, 1, float),
+
 ]
 
 def ask_number(prompt, kind):

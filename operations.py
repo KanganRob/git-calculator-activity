@@ -152,7 +152,9 @@ def percentage(part, whole):
 
     ⚠ MENU: you must also add this to the menu in calculator.py as option "11".
     """
-    raise NotImplementedError("percentage() is broken - fix me!")
+    if whole == 0:
+        raise ValueError("Whole number cannot be zero")
+    return (part / whole) * 100
 
 
 # ---------------------------------------------------------------------------
